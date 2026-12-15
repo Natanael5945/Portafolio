@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18181b"/><stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#fff" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect width="1600" height="1000" fill="url(#dots)"/>
+  <text x="110" y="270" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="96" font-weight="800" fill="#ffffff">Portfolio</text>
+  <text x="110" y="334" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="38" font-weight="500" fill="#ffffff" fill-opacity="0.85">React · TypeScript · Tailwind</text>
+  <g>
+    <rect x="240" y="420" width="1360" height="760" rx="20" fill="#ffffff" fill-opacity="0.97"/>
+    <rect x="240" y="420" width="1360" height="56" rx="20" fill="#f4f4f5"/>
+    <rect x="240" y="456" width="1360" height="20" fill="#f4f4f5"/>
+    <circle cx="272" cy="448" r="8" fill="#ef4444"/>
+    <circle cx="298" cy="448" r="8" fill="#f59e0b"/>
+    <circle cx="324" cy="448" r="8" fill="#22c55e"/>
+    <rect x="370" y="436" width="612" height="24" rx="12" fill="#e4e4e7"/>
+    <rect x="240" y="476" width="220" height="704" fill="#fafafa"/><rect x="268" y="516" width="150" height="16" rx="8" fill="#18181b"/><rect x="268" y="568" width="150" height="16" rx="8" fill="#d4d4d8"/><rect x="268" y="620" width="150" height="16" rx="8" fill="#d4d4d8"/><rect x="268" y="672" width="150" height="16" rx="8" fill="#d4d4d8"/><rect x="268" y="724" width="150" height="16" rx="8" fill="#d4d4d8"/><rect x="268" y="776" width="150" height="16" rx="8" fill="#d4d4d8"/><rect x="500" y="512" width="340" height="120" rx="14" fill="#f4f4f5"/><rect x="524" y="540" width="136" height="14" rx="7" fill="#a1a1aa"/><rect x="524" y="572" width="204" height="30" rx="8" fill="#18181b"/><rect x="860" y="512" width="340" height="120" rx="14" fill="#f4f4f5"/><rect x="884" y="540" width="136" height="14" rx="7" fill="#a1a1aa"/><rect x="884" y="572" width="204" height="30" rx="8" fill="#4f46e5"/><rect x="1220" y="512" width="340" height="120" rx="14" fill="#f4f4f5"/><rect x="1244" y="540" width="136" height="14" rx="7" fill="#a1a1aa"/><rect x="1244" y="572" width="204" height="30" rx="8" fill="#52525b"/><rect x="500" y="662" width="1060" height="474" rx="14" fill="#f4f4f5"/><rect x="530" y="846.6651560550806" width="69.33333333333333" height="259.33484394491944" rx="6" fill="#18181b" fill-opacity="0.55"/><rect x="613.3333333333334" y="744.8216183243212" width="69.33333333333333" height="361.17838167567885" rx="6" fill="#4f46e5" fill-opacity="0.7000000000000001"/><rect x="696.6666666666666" y="973.4480350702697" width="69.33333333333333" height="132.55196492973033" rx="6" fill="#18181b" fill-opacity="0.8500000000000001"/><rect x="780" y="740.353336653488" width="69.33333333333333" height="365.646663346512" rx="6" fill="#4f46e5" fill-opacity="0.55"/><rect x="863.3333333333333" y="860.9785656887161" width="69.33333333333333" height="245.02143431128385" rx="6" fill="#18181b" fill-opacity="0.7000000000000001"/><rect x="946.6666666666666" y="804.9925209555098" width="69.33333333333333" height="301.0074790444902" rx="6" fill="#4f46e5" fill-opacity="0.8500000000000001"/><rect x="1030" y="766.3869786157816" width="69.33333333333333" height="339.61302138421837" rx="6" fill="#18181b" fill-opacity="0.55"/><rect x="1113.3333333333333" y="920.2379827370328" width="69.33333333333333" height="185.7620172629672" rx="6" fill="#4f46e5" fill-opacity="0.7000000000000001"/><rect x="1196.6666666666665" y="733.4514436045611" width="69.33333333333333" height="372.548556395439" rx="6" fill="#18181b" fill-opacity="0.8500000000000001"/><rect x="1280" y="910.4961214101932" width="69.33333333333333" height="195.5038785898069" rx="6" fill="#4f46e5" fill-opacity="0.55"/><rect x="1363.3333333333333" y="771.5988516028876" width="69.33333333333333" height="334.40114839711237" rx="6" fill="#18181b" fill-opacity="0.7000000000000001"/><rect x="1446.6666666666665" y="798.0389994666513" width="69.33333333333333" height="307.96100053334874" rx="6" fill="#4f46e5" fill-opacity="0.8500000000000001"/>
+  </g></svg>

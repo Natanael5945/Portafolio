@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9333ea"/><stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#fff" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect width="1600" height="1000" fill="url(#dots)"/>
+  <text x="110" y="270" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="96" font-weight="800" fill="#ffffff">Pulse Chat</text>
+  <text x="110" y="334" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="38" font-weight="500" fill="#ffffff" fill-opacity="0.85">Real-time messaging</text>
+  <g>
+    <rect x="240" y="420" width="1360" height="760" rx="20" fill="#ffffff" fill-opacity="0.97"/>
+    <rect x="240" y="420" width="1360" height="56" rx="20" fill="#f4f4f5"/>
+    <rect x="240" y="456" width="1360" height="20" fill="#f4f4f5"/>
+    <circle cx="272" cy="448" r="8" fill="#ef4444"/>
+    <circle cx="298" cy="448" r="8" fill="#f59e0b"/>
+    <circle cx="324" cy="448" r="8" fill="#22c55e"/>
+    <rect x="370" y="436" width="612" height="24" rx="12" fill="#e4e4e7"/>
+    <rect x="240" y="476" width="300" height="704" fill="#fafafa"/><circle cx="290" cy="536" r="24" fill="#d4d4d8"/><rect x="330" y="526" width="170" height="16" rx="8" fill="#a1a1aa"/><circle cx="290" cy="616" r="24" fill="#9333ea"/><rect x="330" y="606" width="170" height="16" rx="8" fill="#a1a1aa"/><circle cx="290" cy="696" r="24" fill="#d4d4d8"/><rect x="330" y="686" width="170" height="16" rx="8" fill="#a1a1aa"/><circle cx="290" cy="776" r="24" fill="#d4d4d8"/><rect x="330" y="766" width="170" height="16" rx="8" fill="#a1a1aa"/><circle cx="290" cy="856" r="24" fill="#d4d4d8"/><rect x="330" y="846" width="170" height="16" rx="8" fill="#a1a1aa"/><circle cx="290" cy="936" r="24" fill="#d4d4d8"/><rect x="330" y="926" width="170" height="16" rx="8" fill="#a1a1aa"/><rect x="600" y="516" width="423" height="64" rx="20" fill="#f4f4f5"/><rect x="1211" y="616" width="329" height="64" rx="20" fill="#9333ea"/><rect x="600" y="716" width="517" height="64" rx="20" fill="#f4f4f5"/><rect x="1258" y="816" width="282" height="64" rx="20" fill="#9333ea"/><rect x="600" y="916" width="235" height="64" rx="20" fill="#f4f4f5"/><rect x="1070" y="1016" width="470" height="64" rx="20" fill="#9333ea"/><rect x="580" y="1090" width="980" height="56" rx="28" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="2"/>
+  </g></svg>

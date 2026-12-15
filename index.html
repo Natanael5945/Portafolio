@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- SEO: cambia estos textos por los tuyos -->
+    <title>Alex Rivera · Ingeniero de Sistemas</title>
+    <meta name="description" content="Portafolio de Alex Rivera, Ingeniero de Sistemas y Desarrollador Full-Stack. Proyectos, habilidades, experiencia y contacto." />
+    <meta name="author" content="Alex Rivera" />
+    <meta name="theme-color" content="#4f46e5" />
+
+    <!-- Open Graph (vista previa al compartir en LinkedIn, WhatsApp, etc.) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Alex Rivera · Ingeniero de Sistemas" />
+    <meta property="og:description" content="Proyectos, habilidades y experiencia como Desarrollador Full-Stack." />
+    <meta property="og:image" content="./og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <!-- Aplica el tema antes de pintar para evitar el parpadeo blanco -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Este sitio necesita JavaScript para funcionar.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
